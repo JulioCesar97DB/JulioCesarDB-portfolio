@@ -722,7 +722,7 @@
         "Next.js web app and Expo mobile app on one Supabase backend",
         "Real-time availability and booking engine with Postgres RLS"
       ],
-      "imageAlt": "BookEasely landing page with the headline “The easiest way to book appointments”",
+      "imageAlt": "BookEasely landing page with the headline “Your business, open around the clock” beside a card of today’s open booking slots",
       "architecture": {
         "layers": [
           "Booking flow",
@@ -770,7 +770,7 @@
         "Google Business Profile OAuth to sync reviews and post replies",
         "AI-assisted replies and a pg_cron sync every 30 minutes"
       ],
-      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” and a review stats dashboard",
+      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” over a timeline of a review request, a new Google review and an AI reply",
       "architecture": {
         "layers": [
           "Client Components",
