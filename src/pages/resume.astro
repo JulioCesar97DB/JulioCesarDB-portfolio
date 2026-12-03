@@ -171,7 +171,7 @@ const langs = [...languages]
                     {p.kind && (
                       <span class="sub">
                         {" "}
-                        — {p.kind.charAt(0).toLowerCase() + p.kind.slice(1)}
+                        — {/^.[a-z]/.test(p.kind) ? p.kind.charAt(0).toLowerCase() + p.kind.slice(1) : p.kind}
                         {p.status && ` (${p.status.toLowerCase()})`}
                       </span>
                     )}
@@ -179,7 +179,7 @@ const langs = [...languages]
                   <p class="dates">{p.url ? <a href={p.url}>{bare(p.url)}</a> : p.year}</p>
                 </div>
                 <ul class="points">
-                  {(p.resumeHighlights?.map((n) => p.highlights[n]) ?? p.facts ?? p.highlights.slice(0, 2)).slice(0, 3).map((point) => (
+                  {(p.resumeHighlights?.map((n) => p.highlights[n]).filter((point): point is string => !!point) ?? p.facts ?? p.highlights.slice(0, 2)).slice(0, 3).map((point) => (
                     <li set:html={emphasize(point)} />
                   ))}
                 </ul>
