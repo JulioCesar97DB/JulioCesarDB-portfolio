@@ -12,6 +12,9 @@ const all = projects as Project[];
 const lead = all.find((p) => p.tier === "lead");
 const features = all.filter((p) => p.tier === "feature");
 const arch = lead?.architecture;
+// Projects without a public link render as plain cards: no frame link, no
+// title link, no visit button.
+const LeadFrame = lead?.url ? "a" : "div";
 
 // Screenshots are processed at build time: AVIF with a WebP fallback, in
 // three widths, so a phone downloads a phone-sized file. cv.json names each
@@ -44,13 +47,17 @@ const host = (url: string) => {
         class="mt-10 grid scroll-mt-24 gap-8 lg:mt-14 lg:grid-cols-12 lg:items-start lg:gap-x-12 lg:gap-y-10 [&>*]:min-w-0"
       >
         <div class="lead-stage lg:col-span-7">
-        <a
-          href={lead.url}
-          target="_blank"
-          rel="noopener noreferrer"
+        <LeadFrame
+          {...(lead.url
+            ? {
+                href: lead.url,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                tabindex: "-1",
+                "aria-hidden": "true",
+              }
+            : {})}
           class="lead-rise block rounded-2xl"
-          tabindex="-1"
-          aria-hidden="true"
           data-frame
         >
           <div class="frame">
@@ -66,21 +73,25 @@ const host = (url: string) => {
               decoding="async"
             />
           </div>
-        </a>
+        </LeadFrame>
         </div>
 
         <div class="reveal lg:col-span-5 lg:row-span-2">
           <h3 class="text-[clamp(1.75rem,1.4rem+1.2vw,2.5rem)] leading-tight font-semibold tracking-[-0.03em] [font-stretch:110%]">
-            <a
-              href={lead.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 hover:text-accent"
-              aria-describedby="new-tab-hint"
-            >
-              {lead.title}
-              <Icon name="arrow-up-right" class="size-5 text-ink-3" />
-            </a>
+            {lead.url ? (
+              <a
+                href={lead.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 hover:text-accent"
+                aria-describedby="new-tab-hint"
+              >
+                {lead.title}
+                <Icon name="arrow-up-right" class="size-5 text-ink-3" />
+              </a>
+            ) : (
+              lead.title
+            )}
           </h3>
           <p class="mt-2 text-[0.9375rem] text-ink">{lead.kind}</p>
           <p class="mt-1 text-sm text-ink-3">{lead.role} · <span class="tabular">{lead.year}</span></p>
@@ -95,16 +106,18 @@ const host = (url: string) => {
               <li>{k}</li>
             ))}
           </ul>
-          <a
-            href={lead.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn mt-6"
-          >
-            {host(lead.url)}
-            <Icon name="arrow-up-right" class="size-4 text-ink-3" />
-            <span class="sr-only">(opens in a new tab)</span>
-          </a>
+          {lead.url && (
+            <a
+              href={lead.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn mt-6"
+            >
+              {host(lead.url)}
+              <Icon name="arrow-up-right" class="size-4 text-ink-3" />
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          )}
         </div>
 
         {
