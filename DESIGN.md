@@ -180,7 +180,7 @@ A restrained cool-grey ladder with a single saturated ultramarine-violet voice; 
 
 **Display Font:** Mona Sans Variable (with ui-sans-serif, system-ui, -apple-system, sans-serif)
 **Body Font:** Mona Sans Variable (same stack)
-**Label/Mono Font:** the system monospace (ui-monospace, SF Mono, Cascadia Mono, Roboto Mono, Menlo, Consolas), dates and years only. The page loads no font file for it; the printed resume keeps Geist Mono Variable
+**Label/Mono Font:** the system monospace (ui-monospace, SF Mono, Cascadia Mono, Roboto Mono, Menlo, Consolas), dates and years only. The page loads no font file for it; the printed resume keeps Geist Mono, set (like its Mona Sans) from static cuts in `src/assets/fonts/resume` so the PDF embeds TrueType rather than Type 3 glyphs
 
 **Character:** One grotesque doing all the work, its width axis stretched for the name and section titles and left at 100% for reading. The mono is a data face, not a mood.
 
