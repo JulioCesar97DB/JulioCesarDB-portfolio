@@ -724,15 +724,17 @@ function initScrollSpy(): void {
 }
 
 /**
- * Product frames: the border highlight follows the pointer, and the frame tilts
- * a few degrees toward it in perspective. Writes are batched to one per frame.
+ * Product frames that are links: the border highlight follows the pointer, and
+ * the frame tilts a few degrees toward it in perspective. A frame that is not a
+ * link stays still, so it does not look clickable. Writes are batched to one
+ * per frame.
  */
 function initFrames(): void {
   if (!window.matchMedia("(pointer: fine)").matches) return;
   const tilt = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const MAX_TILT = 4; // degrees
 
-  for (const host of document.querySelectorAll<HTMLElement>("[data-frame]")) {
+  for (const host of document.querySelectorAll<HTMLElement>("a[data-frame]")) {
     const frame = host.querySelector<HTMLElement>(".frame");
     if (!frame) continue;
     let raf = 0;
