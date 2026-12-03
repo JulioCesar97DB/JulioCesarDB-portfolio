@@ -1,33 +1,23 @@
 {
   "basics": {
     "name": "Julio César Díaz",
-    "label": "Full-stack engineer",
-    "tagline": "I lead the frontend of a SaaS that manages 240,000+ business listings across 5,800+ locations. Outside of that, I'm building two products of my own, for web and mobile.",
+    "headline": "Software engineer specializing in frontend",
+    "label": "Software Engineer, Frontend",
+    "tagline": "I build web apps with React and Next.js that load fast and stay easy to change as the product grows. Right now that's a business-listings platform at ConsumrBuzz.",
     "seo": {
-      "title": "Julio César Díaz | Full-stack engineer (React, Next.js)",
-      "description": "Julio César Díaz is a full-stack engineer in West Palm Beach, Florida, building production web apps with React, Next.js, TypeScript, and FastAPI."
+      "title": "Julio César Díaz | Software Engineer, Frontend",
+      "description": "Julio César Díaz is a software engineer in West Palm Beach, Florida, specializing in frontend: production web apps with React, Next.js, and TypeScript."
     },
     "image": "/og.png",
     "email": "juliocesar97db@gmail.com",
     "phone": "+1 561-543-5788",
     "url": "https://www.juliocesardb.com",
-    "summary": "Frontend-leaning full-stack developer with 5+ years architecting and shipping production web apps in React, Next.js, and TypeScript — and owning features end to end across FastAPI, Node, and Supabase/Postgres backends. I take complex products from an empty repo to launch: secure authentication, role-based dashboards, internationalization, and the performance work that keeps everything instant. I sweat the details users feel — accessibility, sub-2s loads, and clean architecture a team can extend without fear.",
-    "resumeSummary": "Full-stack engineer with 5+ years shipping production web apps in React, Next.js, and TypeScript, and owning features end to end across FastAPI, Node, and Supabase/Postgres backends. Takes products from an empty repo to launch: secure authentication, role-based dashboards, internationalization, and performance work. Bilingual in English and Spanish.",
-    "summaryHighlights": [
-      "empty repo to production",
-      "5+ years",
-      "React",
-      "Next.js",
-      "TypeScript",
-      "FastAPI",
-      "100/100 Lighthouse",
-      "95% test coverage",
-      "sub-2s loads"
-    ],
+    "summary": "I'm a software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. I usually start from an empty repo and stay through launch: authentication, role-based dashboards, internationalization, and load times. When a feature needs it, I work on the FastAPI, Node, and Postgres side too.",
+    "resumeSummary": "Software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. Usually starts from an empty repo and stays through launch, and works on the FastAPI, Node, and Postgres side when a feature needs it. Bilingual in English and Spanish.",
     "aboutParagraphs": [
-      "I studied Software Engineering at UCLV in Santa Clara, Cuba, and wrote my first production code there, building internal tools for ETECSA, the national telecom. Since then I've worked from Alicante, Spain, and now West Palm Beach, Florida. The job has stayed the same at its core: take a product from an empty repo to something people use every day.",
-      "Most of my time goes into the frontend: React, Next.js, and TypeScript, structured so a team can keep extending it. I'm just as comfortable on the other side of the API, with FastAPI and Node services, Postgres with row-level security on Supabase, and Docker deploys on Railway and AWS. Owning both sides means fewer handoffs and fewer surprises.",
-      "Day to day I build with AI in the loop. Claude Code is my main tool, extended with MCP servers, custom skills, and plugins, so the routine parts go fast. I still read every change before it ships, and my attention goes to the things that are easy to skip: load times, keyboard access, and empty and error states."
+      "I studied Software Engineering at UCLV in Santa Clara, Cuba, and wrote my first production code there, building internal tools for ETECSA, the national telecom. Since then I've worked from Alicante, Spain, and now West Palm Beach, Florida. Most of that work has been taking a product from an empty repo to something people use every day.",
+      "Most of my time goes into the frontend: React, Next.js, and TypeScript, structured so a team can keep extending it. I also work on the other side of the API, with FastAPI and Node services, Postgres with row-level security on Supabase, and Docker deploys on Railway and AWS.",
+      "Day to day I build with AI in the loop. Claude Code is my main tool, extended with MCP servers, custom skills, and plugins. I read every change before it ships, and I check load times, keyboard access, and the empty and error states."
     ],
     "location": {
       "address": "",
@@ -82,6 +72,9 @@
           "shadcn/ui",
           "HTML & CSS",
           "TanStack Query",
+          "React Hook Form",
+          "Zod",
+          "next-intl",
           "Zustand",
           "Redux"
         ]
@@ -178,32 +171,18 @@
       "url": "https://consumrbuzz.com/",
       "startDate": "2025-10-07",
       "endDate": null,
-      "summary": "Built ConsumrBuzz, a full-stack business intelligence dashboard for business listing management, automated publisher scanning, and analytics reporting — leading the frontend and contributing across the backend.",
+      "summary": "Business intelligence dashboard for managing business listings, with automated publisher scanning and analytics reporting. Leading the frontend and contributing to the backend.",
       "highlights": [
-        "Architected the frontend from scratch and led its build with Next.js 15, React 19, and TypeScript",
-        "Implemented a three-layer data flow architecture (Client Components → TanStack Query Hooks → Server Actions → DAL → API), ensuring secure authentication handling",
-        "Built a role-based access control system supporting 8 roles across Admin, Agency, and SMB dashboards",
-        "Integrated Kinde Auth with secure server-side token management, preventing client-side token exposure",
-        "Implemented full internationalization (i18n) supporting English, Spanish, and French with next-intl",
-        "Developed backend REST APIs with FastAPI (Python) for entity management, analytics, and authentication",
-        "Containerized services with Docker and deployed the platform on Railway",
-        "Integrated the Google Business Profile API to synchronize and manage business listings at scale"
-      ],
-      "responsibilities": [
-        "Lead all frontend architecture decisions and establish development standards",
-        "Design and implement scalable React application with strict TypeScript patterns",
-        "Build comprehensive entity management system for publishers, SMBs, and agencies",
-        "Implement automated scraping job monitoring and analytics dashboards",
-        "Integrate authentication, bulk upload, billing, and document management modules",
-        "Build backend REST APIs with FastAPI and a secure data-access layer",
-        "Containerize services with Docker and manage deployments on Railway",
-        "Integrate the Google Business Profile API for business listing synchronization"
+        "Designed a layered data flow (TanStack Query → Server Actions → data-access layer → FastAPI) that keeps Kinde Auth tokens on the server",
+        "Built role-based access for 8 roles across the Admin, Agency, and SMB dashboards",
+        "Added English, Spanish, and French with next-intl",
+        "Built FastAPI REST APIs for listings, analytics, and authentication, integrated the Google Business Profile API, and deployed the services in Docker on Railway"
       ],
       "achievements": [
-        "Delivered production-ready business intelligence platform from concept to deployment",
-        "Established a strict three-layer architecture pattern ensuring security and maintainability",
-        "Built a modular dashboard supporting multiple user roles with dynamic navigation",
-        "Delivered the full-stack platform end to end — Next.js frontend, FastAPI backend, and Railway deployment"
+        "Took the platform from concept to production",
+        "Set up the layered data flow that every feature follows",
+        "Built a dashboard shell with navigation that changes per role",
+        "Worked across the Next.js frontend, the FastAPI backend, and the Railway deployment"
       ],
       "skills": [
         "Next.js",
@@ -223,8 +202,8 @@
         "Docker",
         "Google Business Profile API"
       ],
-      "metric": "Lead frontend engineer on a platform managing 240,000+ listings across 5,800+ locations",
-      "resumeLead": "Led the frontend of a platform managing 240,000+ business listings across 5,800+ locations, from first commit to production"
+      "metric": "Lead frontend engineer on a platform that manages 240,000+ business listings across 5,800+ locations",
+      "resumeLead": "Led the frontend from the first commit to production with Next.js 15, React 19, and TypeScript, on a platform that manages 240,000+ business listings across 5,800+ locations"
     },
     {
       "name": "Second Window",
@@ -234,25 +213,15 @@
       "url": "https://secondwindow.es",
       "startDate": "2024-10-25",
       "endDate": "2025-10-03",
-      "summary": "Led frontend development for AI-powered educational platforms and a multi-cloud infrastructure visualization tool, delivering two production applications end to end.",
+      "summary": "Frontend work for an AI education service (Turing Dream) and a multi-cloud architecture designer.",
       "highlights": [
-        "Architected and shipped two production web applications for AI-driven educational services from concept to launch",
-        "Built a drag-and-drop cloud infrastructure designer with XYFlow, in the spirit of draw.io: you draw the architecture and it deploys to AWS, Azure, or GCP through Terraform. It never reached production",
-        "The hard part of the designer: every cloud resource was its own kind of node with its own configuration, and the parent-child nesting between them ran deep",
-        "Integrated Azure AD SSO authentication and Stripe subscription billing with webhook handling",
-        "Implemented a real-time cost estimation engine calculating infrastructure pricing across three cloud providers"
-      ],
-      "responsibilities": [
-        "Own frontend architecture decisions, tech stack selection, and code quality standards",
-        "Design and build interactive React applications with TypeScript, Zustand state management, and modern tooling",
-        "Integrate enterprise third-party services including Azure AD, Stripe, and multi-cloud provider APIs",
-        "Implement comprehensive testing strategies with Jest and React Testing Library achieving high coverage",
-        "Collaborate with backend engineers on REST API contracts and data integration patterns"
+        "Built a drag-and-drop multi-cloud architecture designer (React, XYFlow) that deployed to AWS, Azure, or GCP through Terraform, with live cost estimates; it never reached production",
+        "In the designer, each cloud resource was its own node type with its own configuration, nested several levels deep",
+        "Integrated Azure AD SSO and Stripe subscription billing with webhook handling"
       ],
       "achievements": [
-        "Built a visual cloud architecture designer for drawing infrastructure and deploying it through Terraform (not released)",
-        "Built a real-time multi-cloud cost calculator for the designer",
-        "Established reusable component library and development standards that improved team velocity by 40%"
+        "Built a visual cloud architecture designer that deployed through Terraform (not released)",
+        "Built the live multi-cloud cost estimates for the designer"
       ],
       "skills": [
         "React",
@@ -266,11 +235,10 @@
       ],
       "resumeHighlights": [
         0,
-        1,
-        3
+        2
       ],
-      "metric": "Component library that improved team velocity by 40%",
-      "resumeLead": "Established a reusable component library and development standards that improved team velocity by 40%"
+      "metric": "Led the frontend of two production React apps for an AI education service",
+      "resumeLead": "Led the frontend of two production React apps for an AI education service, a public platform and an admin panel, from concept to launch"
     },
     {
       "name": "Freelance",
@@ -280,22 +248,15 @@
       "url": "",
       "startDate": "2024-03-01",
       "endDate": "2024-10-20",
-      "summary": "Built the frontend of a sports betting platform as part of a team, with real-time odds and live data feeds, and set up its deployment on AWS Amplify.",
+      "summary": "Built the frontend of a sports betting platform with a team, from the first build to launch.",
       "highlights": [
-        "Built a React SPA for sports betting with a team, with live odds updates across multiple sports categories",
-        "Deployed via an AWS Amplify CI/CD pipeline with automated preview environments per branch",
-        "Achieved 95% test coverage with Jest and React Testing Library, ensuring production reliability"
-      ],
-      "responsibilities": [
-        "Develop the React-based betting platform with a team, from concept to production",
-        "Build responsive, accessible UI components with Tailwind CSS",
-        "Integrate third-party sports data APIs for real-time odds and live match tracking",
-        "Establish testing strategies, CI/CD pipelines, and code quality standards"
+        "Built a React SPA with live odds updates across multiple sports",
+        "Set up an AWS Amplify CI/CD pipeline with a preview environment for each branch",
+        "Wrote tests with Jest and React Testing Library and kept Lighthouse performance scores at 90+"
       ],
       "achievements": [
-        "Delivered a production-ready betting platform within a 6-month timeline as part of a team",
-        "Built a modular, scalable architecture enabling rapid feature additions post-launch",
-        "Optimized Core Web Vitals achieving sub-2s LCP and 90+ Lighthouse performance scores"
+        "Launched the platform within 6 months",
+        "Brought LCP under 2s with 90+ Lighthouse performance scores"
       ],
       "skills": [
         "React",
@@ -304,33 +265,24 @@
         "AWS Amplify",
         "Jest"
       ],
-      "metric": "Shipped in 6 months with 95% test coverage and sub-2s LCP"
+      "metric": "Launched in 6 months with 95% test coverage and sub-2s LCP"
     },
     {
       "name": "Legacy BHC",
-      "position": "Web Developer / IT Specialist",
+      "position": "Web Developer & IT Specialist",
       "location_type": "On-site",
       "location": "West Palm Beach, Florida",
       "url": "https://legacybhc.com",
       "startDate": "2023-01-15",
       "endDate": "2024-03-04",
-      "summary": "Built enterprise internal tools for a behavioral healthcare company, digitizing employee certification tracking, vacation management, and HR workflows.",
+      "summary": "Built internal tools for a behavioral healthcare company and administered its IT systems.",
       "highlights": [
-        "Developed a full employee management suite with Next.js and MongoDB, replacing manual spreadsheet-based processes",
-        "Translated complex Figma design systems into pixel-perfect, responsive React components",
-        "Managed AWS infrastructure deployments and maintained Windows Server/Active Directory environments"
-      ],
-      "responsibilities": [
-        "Develop and maintain internal web applications for certification tracking, vacation scheduling, and employee onboarding",
-        "Implement pixel-perfect responsive interfaces from detailed Figma design specifications",
-        "Build reusable component library and establish frontend code quality standards",
-        "Manage AWS deployments, CI/CD pipelines, and application infrastructure",
-        "Administer IT systems including Active Directory, Office 365, and network infrastructure"
+        "Built certification tracking, vacation scheduling, and onboarding modules with Next.js and MongoDB",
+        "Built responsive React components from Figma designs",
+        "Managed AWS deployments and maintained Windows Server and Active Directory"
       ],
       "achievements": [
-        "Digitized employee certification tracking, eliminating manual processes and reducing administrative overhead by 60%",
-        "Delivered a complete HR management platform serving 200+ employees across multiple facilities",
-        "Maintained 99.9% uptime across all managed applications and IT infrastructure"
+        "Built an HR platform used by 200+ employees across multiple facilities"
       ],
       "skills": [
         "Next.js",
@@ -341,7 +293,7 @@
         "Jest",
         "Figma"
       ],
-      "metric": "Cut administrative overhead by 60% for 200+ employees"
+      "metric": "Replaced spreadsheet-based HR processes for 200+ employees with a Next.js app"
     },
     {
       "name": "ETECSA",
@@ -351,23 +303,14 @@
       "url": "https://www.etecsa.cu/",
       "startDate": "2019-09-02",
       "endDate": "2021-12-12",
-      "summary": "Developed internal web applications for Cuba's national telecommunications company, building management systems that streamlined regional operations for thousands of users.",
+      "summary": "Built internal web applications for Cuba's national telecommunications company.",
       "highlights": [
-        "Built a phone line transfer management system that automated previously manual workflows, improving regional processing efficiency by 40%",
-        "Developed an employee feedback and evaluation platform with a React frontend and a Django REST API backend",
-        "Integrated frontend applications with existing enterprise systems and legacy databases"
-      ],
-      "responsibilities": [
-        "Design and develop internal web applications for telecommunications operations and HR management",
-        "Build responsive, accessible UI components with React and Tailwind CSS",
-        "Integrate frontend applications with Django REST API backends and legacy systems",
-        "Maintain and modernize existing codebases while ensuring zero-downtime operations",
-        "Collaborate in code reviews, technical planning, and cross-team coordination"
+        "Built a phone line transfer management system that replaced a manual workflow",
+        "Built an employee feedback and evaluation platform with a React frontend and a Django REST API",
+        "Connected the frontend apps to existing internal systems and legacy databases"
       ],
       "achievements": [
-        "Delivered telecommunications management platform serving 10,000+ daily users across regional offices",
-        "Automated employee feedback workflows reducing collection and processing time by 50%",
-        "Maintained zero-downtime record across all production deployments"
+        "Built a telecommunications management platform used by 10,000+ people a day across regional offices"
       ],
       "skills": [
         "React",
@@ -378,8 +321,8 @@
         "Jest",
         "Git"
       ],
-      "metric": "Served 10,000+ daily users across regional offices",
-      "resumeLead": "Delivered a telecommunications management platform serving 10,000+ daily users across regional offices"
+      "metric": "Used by 10,000+ people a day across regional offices",
+      "resumeLead": "Built a telecommunications management platform used by 10,000+ people a day across regional offices"
     }
   ],
   "education": [
@@ -389,230 +332,7 @@
       "area": "Software Engineering",
       "studyType": "Bachelor",
       "startDate": "2016-09-03",
-      "endDate": "2021-12-12",
-      "score": "3.8",
-      "courses": [
-        "CS101 - Introduction to Computer Science",
-        "CS102 - Data Structures"
-      ]
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Software Engineering Certificate",
-      "date": "2021-12-12",
-      "issuer": "UCLV",
-      "url": "https://www.uclv.edu.cu/"
-    }
-  ],
-  "skills": [
-    {
-      "name": "React",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "Tailwind",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Fullstack"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
-      ]
-    },
-    {
-      "name": "Jest",
-      "level": "Intermediate",
-      "keywords": [
-        "Testing",
-        "JavaScript",
-        "Unit Testing",
-        "Integration Testing"
-      ]
-    },
-    {
-      "name": "GraphQL",
-      "level": "Intermediate",
-      "keywords": [
-        "Web Development",
-        "APIs",
-        "Data Fetching",
-        "Frontend",
-        "Backend"
-      ]
-    },
-    {
-      "name": "Redux",
-      "level": "Intermediate",
-      "keywords": [
-        "State Management",
-        "Web Development",
-        "Frontend",
-        "JavaScript"
-      ]
-    },
-    {
-      "name": "HTML",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Semantic HTML",
-        "Accessibility"
-      ]
-    },
-    {
-      "name": "CSS",
-      "level": "Expert",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "Git",
-      "level": "Intermediate",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "level": "Intermediate",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
-      ]
-    },
-    {
-      "name": "Docker",
-      "level": "Intermediate",
-      "keywords": [
-        "Containerization",
-        "DevOps",
-        "Deployment",
-        "Backend"
-      ]
-    },
-    {
-      "name": "MariaDB",
-      "level": "Intermediate",
-      "keywords": [
-        "Databases",
-        "SQL",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "MongoDB",
-      "level": "Intermediate",
-      "keywords": [
-        "Databases",
-        "NoSQL",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "Django",
-      "level": "Intermediate",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "Python",
-        "Framework"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "level": "Intermediate",
-      "keywords": [
-        "Backend",
-        "JavaScript",
-        "REST APIs",
-        "Server"
-      ]
-    },
-    {
-      "name": "Python",
-      "level": "Intermediate",
-      "keywords": [
-        "Backend",
-        "FastAPI",
-        "Scripting"
-      ]
-    },
-    {
-      "name": "FastAPI",
-      "level": "Intermediate",
-      "keywords": [
-        "Backend",
-        "Python",
-        "REST APIs"
-      ]
-    },
-    {
-      "name": "Supabase",
-      "level": "Intermediate",
-      "keywords": [
-        "Backend",
-        "PostgreSQL",
-        "Auth",
-        "Row-Level Security"
-      ]
-    },
-    {
-      "name": "PostgreSQL",
-      "level": "Intermediate",
-      "keywords": [
-        "Databases",
-        "SQL",
-        "Data Storage",
-        "Backend"
-      ]
+      "endDate": "2021-12-12"
     }
   ],
   "languages": [
@@ -625,31 +345,19 @@
       "fluency": "Native Speaker"
     }
   ],
-  "interests": [
-    {
-      "name": "Technology",
-      "keywords": [
-        "AI",
-        "Blockchain",
-        "Astro",
-        "Backend"
-      ]
-    }
-  ],
   "references": [],
   "projects": [
     {
       "name": "ConsumrBuzz SaaS - Business Intelligence Dashboard",
       "image": "/projects/consumrbuzz.webp",
       "isActive": true,
-      "description": "Full-stack SaaS platform for business listing management with automated publisher scanning, analytics, and multi-tenant role-based dashboards, powered by a FastAPI backend deployed on Railway.",
+      "description": "SaaS platform for managing business listings, with automated publisher scanning, analytics, and role-based dashboards for each tenant. The backend is FastAPI, deployed on Railway.",
       "highlights": [
-        "Led the frontend build from scratch with Next.js 15, React 19, TypeScript, and Tailwind v4",
-        "Three-layer secure architecture: Client → Server Actions → DAL → FastAPI backend",
+        "Led the frontend from the first commit with Next.js 15, React 19, TypeScript, and Tailwind v4",
+        "Layered data flow: TanStack Query → Server Actions → data-access layer → FastAPI, with auth tokens kept on the server",
         "Role-based dashboards for 8 user roles across Admin, Agency, and SMB tenants",
-        "Full i18n support (EN/ES/FR) with Kinde Auth and automated publisher scraping workflows",
-        "Built backend REST APIs with FastAPI, containerized with Docker and deployed on Railway",
-        "Integrated the Google Business Profile API for business listing synchronization"
+        "English, Spanish, and French with next-intl, and automated publisher scanning",
+        "FastAPI REST APIs in Docker on Railway, and a Google Business Profile API integration for listing sync"
       ],
       "url": "",
       "year": "2025",
@@ -693,10 +401,10 @@
       "isActive": true,
       "description": "Cross-platform appointment-booking SaaS for small and medium businesses. Clients discover businesses, browse services, pick a worker, and book online, while owners manage their profile, services, staff, and schedule from both web and mobile.",
       "highlights": [
-        "Built a full-stack product: a Next.js 16 / React 19 web app and an Expo SDK 54 / React Native mobile app sharing one Supabase backend",
-        "Implemented phone OTP authentication via Twilio plus Google OAuth, with role-based access for clients, business owners, and workers",
-        "Designed a real-time availability and time-slot booking engine on Supabase (Postgres, RLS, Realtime, Edge Functions)",
-        "Automated SMS reminders and push notifications through Twilio and Expo Push via scheduled Edge Functions to cut no-shows"
+        "A Next.js 16 / React 19 web app and an Expo SDK 54 / React Native mobile app sharing one Supabase backend",
+        "Phone OTP sign-in via Twilio plus Google OAuth, with role-based access for clients, business owners, and workers",
+        "Real-time availability and booking on Supabase (Postgres, RLS, Realtime), with a Postgres exclusion constraint that prevents double booking",
+        "SMS reminders and push notifications through Twilio and Expo Push, sent by scheduled Edge Functions"
       ],
       "url": "",
       "github": "",
@@ -715,7 +423,7 @@
       ],
       "tier": "feature",
       "title": "BookEasely",
-      "kind": "Appointment booking, web and mobile",
+      "kind": "Appointment booking for web and mobile",
       "role": "Personal product, in development",
       "status": "In development",
       "facts": [
@@ -732,7 +440,12 @@
           "Edge Functions for SMS and push"
         ],
         "note": "A Postgres exclusion constraint keeps a worker from being double-booked, whatever the client sends."
-      }
+      },
+      "resumeHighlights": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "name": "ReviewBoost",
@@ -740,10 +453,10 @@
       "isActive": true,
       "description": "Review-management platform for local businesses — collect more Google reviews through QR codes and trackable request links, reply with AI-assisted responses, and monitor reputation from a single dashboard across web and mobile.",
       "highlights": [
-        "Built a Next.js 16 full-stack web app and an Expo React Native mobile app on a shared Supabase backend with a 12-table RLS-secured schema",
-        "Integrated Google Business Profile OAuth to sync reviews and post replies directly to Google",
-        "Generated trackable review-request links and QR codes that route customers straight to the business's Google review page",
-        "Added AI-assisted reply suggestions (OpenAI) and a pg_cron job that auto-syncs reviews every 30 minutes"
+        "A Next.js 16 web app and an Expo React Native mobile app on a shared Supabase backend with a 12-table schema under row-level security",
+        "Google Business Profile OAuth to sync reviews and post replies to Google",
+        "Trackable review-request links and QR codes that open the business's Google review page",
+        "AI-suggested replies (OpenAI) and a pg_cron job that syncs reviews every 30 minutes"
       ],
       "url": "",
       "github": "",
@@ -780,18 +493,22 @@
           "Supabase, Google, and OpenAI"
         ],
         "note": "Reads go to Postgres under row-level security. Google and OpenAI calls only happen in route handlers."
-      }
+      },
+      "resumeHighlights": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "name": "Turing Dream",
       "image": "/projects/turingdream.webp",
       "isActive": true,
-      "description": "AI-powered educational services platform built as two production web apps — a public-facing product and an internal admin panel — with multi-role access and subscription billing.",
+      "description": "AI education service built as two production web apps, a public platform and an internal admin panel, with multi-role access and subscription billing.",
       "highlights": [
-        "Built two production React applications — a public platform and an admin panel — for AI-driven educational services",
-        "Implemented multi-role authentication with Azure AD and Stripe subscription billing with account/user linkage",
-        "Led all UI/UX development, API integration, and frontend architecture decisions",
-        "Delivered a scalable, maintainable codebase backed by React Testing Library coverage"
+        "Built two production React apps, a public platform and an admin panel, for an AI education service",
+        "Implemented multi-role sign-in with Azure AD and Stripe subscription billing linked to accounts and users",
+        "Led the UI development, API integration, and frontend architecture"
       ],
       "url": "",
       "github": "",
@@ -831,13 +548,13 @@
     {
       "name": "Professional Portfolio",
       "isActive": true,
-      "description": "Personal portfolio and CV website built for performance, accessibility, and SEO.",
+      "description": "Personal portfolio and resume site.",
       "highlights": [
-        "Built with Astro achieving 100 Lighthouse performance score and fast static page loads",
+        "Built with Astro as a static site, with a 100 Lighthouse performance score",
         "Light and dark themes that follow the system and can be pinned from the top bar",
-        "Fully responsive design with print-optimized CV export for PDF generation"
+        "Responsive layout, and a resume page that prints to the downloadable PDF"
       ],
-      "url": "https://juliocesardb.com",
+      "url": "https://www.juliocesardb.com",
       "github": "https://github.com/JulioCesar97DB/JulioCesarDB-portfolio",
       "year": "2024",
       "madeAt": "Personal",
@@ -854,10 +571,10 @@
       "isActive": true,
       "description": "Visual tool for drawing cloud architectures across AWS, Azure, and GCP, estimating their costs, and deploying them through Terraform. Built at Second Window; it never reached production.",
       "highlights": [
-        "Drag-and-drop canvas built with React and XYFlow for visual cloud architecture design",
-        "Real-time cost estimation engine calculating pricing across three major cloud providers",
-        "Azure AD SSO authentication and Stripe subscription billing integration",
-        "Zustand-powered state management for complex multi-resource architecture graphs"
+        "Drag-and-drop canvas built with React and XYFlow",
+        "Live cost estimates across AWS, Azure, and GCP",
+        "Azure AD SSO and Stripe subscription billing",
+        "Zustand state for nested multi-resource architecture graphs"
       ],
       "url": "",
       "year": "2025",
@@ -897,11 +614,11 @@
     {
       "name": "Employee Management Suite",
       "isActive": false,
-      "description": "Enterprise HR platform for certification tracking, vacation scheduling, and employee onboarding across multiple healthcare facilities.",
+      "description": "Internal HR platform for certification tracking, vacation scheduling, and employee onboarding across multiple healthcare facilities.",
       "highlights": [
-        "Next.js application with MongoDB backend serving 200+ employees",
-        "Digitized manual HR processes reducing administrative overhead by 60%",
-        "Pixel-perfect implementation from Figma designs with role-based access control"
+        "Next.js application with a MongoDB backend, used by 200+ employees",
+        "Replaced spreadsheet-based certification tracking and vacation scheduling",
+        "Built from Figma designs, with role-based access control"
       ],
       "url": "",
       "year": "2023",
@@ -919,9 +636,9 @@
       "isActive": false,
       "description": "Internal platform for managing phone line transfers and employee evaluations for Cuba's national telecom provider.",
       "highlights": [
-        "React frontend integrated with Django REST API backend",
-        "Served 10,000+ daily users across regional telecommunications offices",
-        "Automated manual workflows improving regional processing efficiency by 40%"
+        "React frontend on a Django REST API backend",
+        "Used by 10,000+ people a day across regional telecommunications offices",
+        "Replaced a manual phone line transfer workflow"
       ],
       "url": "",
       "year": "2020",

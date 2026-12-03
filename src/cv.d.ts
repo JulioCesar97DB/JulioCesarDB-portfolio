@@ -4,17 +4,17 @@ export interface CV {
   volunteer: Array<Volunteer>;
   education: Array<Education>;
   awards: Array<Awards>;
-  certificates: Array<Certificates>;
   publications: Array<Publications>;
-  skills: Array<Skills>;
   languages: Array<Languages>;
-  interests: Array<Interests>;
   references: Array<References>;
   projects: Array<Projects>;
 }
 
 interface Basics {
   name: string;
+  /** The hero's bold lead-in; falls back to `label`. */
+  headline?: string;
+  /** Short job title: resume header, structured data, social image alt. */
   label: string;
   tagline?: string;
   /** Search and social preview: a title near 55 characters, a description near 150. */
@@ -26,7 +26,6 @@ interface Basics {
   summary: string;
   /** Third-person summary for the resume; falls back to `summary`. */
   resumeSummary?: string;
-  summaryHighlights?: Array<string>;
   aboutParagraphs?: Array<string>;
   resume?: string;
   toolkit?: Array<{ group: string; items: Array<string> }>;
@@ -60,7 +59,6 @@ interface Work {
   endDate: DateStr | null;
   summary: string;
   highlights: Highlight;
-  responsibilities?: Array<string>;
   achievements?: Array<string>;
   skills?: Array<string>;
   location?: string;
@@ -85,24 +83,11 @@ interface Volunteer {
   highlights: Highlight;
 }
 
-interface Skills {
-  name: string;
-  level: string;
-  keywords: Array<string>;
-}
-
 interface Awards {
   title: string;
   date: string;
   awarder: string;
   summary: string;
-}
-
-interface Certificates {
-  name: string;
-  date: DateStr;
-  issuer: string;
-  url: string;
 }
 
 interface Publications {
@@ -120,8 +105,6 @@ interface Education {
   studyType: string;
   startDate: DateStr;
   endDate: DateStr;
-  score: string;
-  courses: Array<string>;
 }
 
 interface Languages {
@@ -166,13 +149,10 @@ interface Projects {
   /** Where an unfinished project stands, e.g. "In development". */
   status?: string;
   facts?: Array<string>;
+  /** Which highlights the resume prints, by position; falls back to `facts`. */
+  resumeHighlights?: Array<number>;
   /** Request path through the system, outermost layer first. */
   architecture?: { layers: Array<string>; note?: string };
-}
-
-interface Interests {
-  name: string;
-  keywords: Array<string>;
 }
 
 interface References {

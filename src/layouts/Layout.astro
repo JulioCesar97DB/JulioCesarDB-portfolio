@@ -17,7 +17,7 @@ interface Props {
 }
 
 const { basics, work, education } = cvData as unknown as CV;
-const { name, label, image, summary, seo, location, profiles, email, coreSkills = [] } = basics;
+const { name, headline, label, image, summary, seo, location, profiles, email, coreSkills = [] } = basics;
 
 // Search results cut titles near 60 characters and descriptions near 155, so
 // both come from basics.seo, written to fit, not from the long summary.
@@ -26,7 +26,7 @@ const metaDescription = Astro.props.description ?? seo?.description ?? summary;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const socialImage = new URL(image, Astro.site).href;
-const imageAlt = `${name}, ${label.toLowerCase()}`;
+const imageAlt = `${name}, ${(headline ?? label).toLowerCase()}`;
 
 // Only the profiles the page itself links to.
 const sameAs = socialLinks(profiles).map((p) => p.url);

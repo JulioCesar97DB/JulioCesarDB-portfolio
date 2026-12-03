@@ -80,7 +80,7 @@ The home page and the resume read the same data, so they never disagree. A proje
 
 ## Resume
 
-[`src/pages/resume.astro`](src/pages/resume.astro) is a single column of real text, in reading order, so applicant tracking systems parse it cleanly. `public/resume.pdf` is that page printed to Letter, and the download buttons serve it as `Julio-Cesar-Diaz-Resume.pdf`. The page is marked `noindex` and left out of the sitemap.
+[`src/pages/resume.astro`](src/pages/resume.astro) is a single column of real text, in reading order, so applicant tracking systems parse it cleanly. It sets static cuts of its fonts, one per weight and width, because a PDF printed from a variable font holds Type 3 glyphs that some readers (Apple's PDFKit) extract with words split apart. `public/resume.pdf` is that page printed to Letter, and the download buttons serve it as `Julio-Cesar-Diaz-Resume.pdf`. The page is marked `noindex` and left out of the sitemap.
 
 ## Search and sharing
 
@@ -100,7 +100,7 @@ npm run build     # astro check, then the static build in dist/
 npm run preview   # serve dist/ locally
 ```
 
-`npm run fonts` re-cuts the self-hosted Mona Sans file to the characters the page sets ([`scripts/subset-fonts.mjs`](scripts/subset-fonts.mjs)).
+`npm run fonts` re-cuts the self-hosted Mona Sans file to the characters the page sets, and the resume's static font cuts with it ([`scripts/subset-fonts.mjs`](scripts/subset-fonts.mjs)).
 
 ## Hosting and deployments
 

@@ -10,7 +10,7 @@ import { basics as rawBasics, work as rawWork } from "@cv";
 const basics = rawBasics as CV["basics"];
 const work = rawWork as CV["work"];
 
-const { name, label, tagline, location, resume, profiles, coreSkills = [] } = basics;
+const { name, headline, label, tagline, location, resume, profiles, coreSkills = [] } = basics;
 
 const firstYear = Math.min(...work.map((job) => new Date(job.startDate).getUTCFullYear()));
 const links = socialLinks(profiles);
@@ -23,7 +23,7 @@ const links = socialLinks(profiles);
   <h1 class="hero-name" data-hero-name>{name}</h1>
 
   <p class="mt-6 max-w-[40ch] text-lead text-ink sm:mt-8">
-    <span class="font-semibold">{label}.</span>{" "}
+    <span class="font-semibold">{headline ?? label}.</span>{" "}
     <span class="text-ink-2">{tagline}</span>
   </p>
 
