@@ -17,6 +17,7 @@ interface Basics {
   headline?: string;
   /** Short job title: resume header, structured data, social image alt. */
   label: string;
+  /** Follows the lead-in, quieter; **marked** words are set strong. */
   tagline?: string;
   /** Search and social preview: a title near 55 characters, a description near 150. */
   seo?: { title: string; description: string };

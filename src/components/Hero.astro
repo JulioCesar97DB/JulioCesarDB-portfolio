@@ -18,6 +18,7 @@ const links = socialLinks(profiles);
 // The key terms of the lead-in read as the title; the words joining them sit
 // back in the tagline's colour and weight.
 const leadIn = headline ? emphasisParts(headline) : [{ text: label, strong: true }];
+const taglineParts = tagline ? emphasisParts(tagline) : [];
 ---
 
 <!-- No isolation or z-index here on purpose: the name must be able to render
@@ -35,7 +36,9 @@ const leadIn = headline ? emphasisParts(headline) : [{ text: label, strong: true
         </span>
       ))
     }{" "}
-    <span class="text-ink-2">{tagline}</span>
+    <span class="text-ink-2">
+      {taglineParts.map((part) => (part.strong ? <span class="font-semibold text-ink">{part.text}</span> : part.text))}
+    </span>
   </p>
 
   {
