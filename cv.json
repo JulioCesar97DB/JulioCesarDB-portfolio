@@ -651,7 +651,7 @@
         "Built backend REST APIs with FastAPI, containerized with Docker and deployed on Railway",
         "Integrated the Google Business Profile API for business listing synchronization"
       ],
-      "url": "https://app.consumrbuzz.com/en",
+      "url": "",
       "year": "2025",
       "madeAt": "ConsumrBuzz",
       "keywords": [
@@ -698,7 +698,7 @@
         "Designed a real-time availability and time-slot booking engine on Supabase (Postgres, RLS, Realtime, Edge Functions)",
         "Automated SMS reminders and push notifications through Twilio and Expo Push via scheduled Edge Functions to cut no-shows"
       ],
-      "url": "https://bookeasely.com/",
+      "url": "",
       "github": "",
       "year": "2025",
       "madeAt": "Personal",
@@ -722,7 +722,7 @@
         "Next.js web app and Expo mobile app on one Supabase backend",
         "Real-time availability and booking engine with Postgres RLS"
       ],
-      "imageAlt": "BookEasely landing page with the headline “The easiest way to book appointments”",
+      "imageAlt": "BookEasely landing page with the headline “Your business, open around the clock” beside a card of today’s open booking slots",
       "architecture": {
         "layers": [
           "Booking flow",
@@ -745,7 +745,7 @@
         "Generated trackable review-request links and QR codes that route customers straight to the business's Google review page",
         "Added AI-assisted reply suggestions (OpenAI) and a pg_cron job that auto-syncs reviews every 30 minutes"
       ],
-      "url": "https://review-boost.app/",
+      "url": "",
       "github": "",
       "year": "2025",
       "madeAt": "Personal",
@@ -770,7 +770,7 @@
         "Google Business Profile OAuth to sync reviews and post replies",
         "AI-assisted replies and a pg_cron sync every 30 minutes"
       ],
-      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” and a review stats dashboard",
+      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” over a timeline of an SMS review request, the link being opened and a new 5-star Google review",
       "architecture": {
         "layers": [
           "Client Components",

@@ -550,7 +550,9 @@
     transition: opacity 0.35s ease;
     pointer-events: none;
   }
-  .frame:hover::after,
+  /* Only a frame that is a link lights up; a frame with nowhere to go stays
+     neutral (Reserved Accent Rule). */
+  a:hover > .frame::after,
   a:focus-visible .frame::after {
     opacity: 1;
   }
