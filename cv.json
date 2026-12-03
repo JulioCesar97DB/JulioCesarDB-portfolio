@@ -770,7 +770,7 @@
         "Google Business Profile OAuth to sync reviews and post replies",
         "AI-assisted replies and a pg_cron sync every 30 minutes"
       ],
-      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” over a timeline of a review request, a new Google review and an AI reply",
+      "imageAlt": "ReviewBoost landing page with the headline “Turn happy customers into 5-star reviews” over a timeline of an SMS review request, the link being opened and a new 5-star Google review",
       "architecture": {
         "layers": [
           "Client Components",
