@@ -149,6 +149,8 @@ interface Projects {
   /** Where an unfinished project stands, e.g. "In development". */
   status?: string;
   facts?: Array<string>;
+  /** Which highlights the resume prints, by position; falls back to `facts`. */
+  resumeHighlights?: Array<number>;
   /** Request path through the system, outermost layer first. */
   architecture?: { layers: Array<string>; note?: string };
 }

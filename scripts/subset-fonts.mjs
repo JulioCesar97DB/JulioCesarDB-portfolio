@@ -34,6 +34,38 @@ await mkdir(new URL(".", target), { recursive: true });
 await writeFile(target, output);
 
 const kb = (n) => `${(n / 1000).toFixed(1)} KB`;
+
+// The resume gets static cuts, one per weight and width its stylesheet sets.
+// Chrome writes a variable font into a PDF as Type 3 glyphs, which Apple's
+// PDFKit reads back with words broken apart ("Azure A / D"); a static font
+// is embedded as TrueType and reads back whole. resume.astro declares every
+// file in src/assets/fonts/resume by the weight and width in its name, so
+// add a pair here when the resume starts using a new one.
+const resumeDir = new URL("../src/assets/fonts/resume/", import.meta.url);
+const resumeCuts = [
+  { family: "mona-sans", file: source, wght: [420, 460, 540, 560, 600, 620], wdth: 100 },
+  { family: "mona-sans", file: source, wght: [640], wdth: 110 },
+  { family: "mona-sans", file: source, wght: [640], wdth: 116 },
+  {
+    family: "geist-mono",
+    file: new URL(
+      "../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+      import.meta.url,
+    ),
+    wght: [420],
+  },
+];
+await mkdir(resumeDir, { recursive: true });
+for (const cut of resumeCuts) {
+  const variable = await readFile(cut.file);
+  for (const wght of cut.wght) {
+    const axes = cut.wdth ? { wght, wdth: cut.wdth } : { wght };
+    const name = [cut.family, wght, cut.wdth].filter(Boolean).join("-") + ".woff2";
+    const file = await subsetFont(variable, ascii + extra, { targetFormat: "woff2", variationAxes: axes });
+    await writeFile(new URL(name, resumeDir), file);
+    console.log(`resume/${name}: ${kb(file.length)}`);
+  }
+}
 const ranges = [...new Set([...extra].map((c) => c.codePointAt(0)))]
   .sort((a, b) => a - b)
   .map((cp) => `U+${cp.toString(16).toUpperCase().padStart(4, "0")}`);

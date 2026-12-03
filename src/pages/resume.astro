@@ -9,6 +9,24 @@ import type { CV } from "@/cv";
 import cvData from "@cv";
 import { formatDateRange } from "@/utils/dates";
 
+// Static cuts of both faces, one per weight and width this page sets (see
+// scripts/subset-fonts.mjs). Printed from the variable fonts, the PDF holds
+// Type 3 glyphs that Apple's PDFKit reads back with words split apart; the
+// variable fonts stay behind them for any character the cuts lack.
+const cuts = import.meta.glob<string>("@/assets/fonts/resume/*.woff2", {
+  query: "?url",
+  import: "default",
+  eager: true,
+});
+const fontFaces = Object.entries(cuts)
+  .map(([path, url]) => {
+    const [, face, weight, stretch = "100"] = path.match(/\/(mona-sans|geist-mono)-(\d+)(?:-(\d+))?\.woff2$/) ?? [];
+    if (!face) throw new Error(`Unexpected resume font file name: ${path}`);
+    const family = face === "mona-sans" ? "Mona Sans Resume" : "Geist Mono Resume";
+    return `@font-face{font-family:"${family}";font-weight:${weight};font-stretch:${stretch}%;src:url(${url}) format("woff2");}`;
+  })
+  .join("");
+
 const cv = cvData as unknown as CV;
 const { basics, work, projects, education, languages } = cv;
 
@@ -41,10 +59,12 @@ const emphasize = (text: string) =>
 const personal = projects.filter((p) => p.madeAt === "Personal" && p.tier === "feature");
 
 // Skills, most relevant first. On paper the one-item Mobile group folds into
-// Frontend, so every row carries a real list.
-const core = (basics.coreSkills ?? []).map((skill) => skill.name);
-const rest = (name: string) =>
-  (basics.toolkit ?? []).find((g) => g.group === name)?.items.filter((item) => !core.includes(item)) ?? [];
+// Frontend, so every row carries a real list. AI tools are listed under AI
+// tooling, not in the core stack, even where the site shows them as core.
+const group = (name: string) => (basics.toolkit ?? []).find((g) => g.group === name)?.items ?? [];
+const ai = group("AI tooling");
+const core = (basics.coreSkills ?? []).map((skill) => skill.name).filter((name) => !ai.includes(name));
+const rest = (name: string) => group(name).filter((item) => !core.includes(item));
 const skillGroups = [
   { group: "Core stack", items: core },
   { group: "Frontend & mobile", items: [...rest("Frontend"), ...rest("Mobile")] },
@@ -52,7 +72,7 @@ const skillGroups = [
   { group: "Cloud & DevOps", items: rest("Infrastructure") },
   { group: "Integrations", items: rest("Integrations") },
   { group: "Testing", items: rest("Testing") },
-  { group: "AI tooling", items: rest("AI tooling") },
+  { group: "AI tooling", items: ai },
 ].filter((g) => g.items.length > 0);
 
 const degree = education[0];
@@ -73,6 +93,7 @@ const langs = [...languages]
     <meta name="robots" content="noindex" />
     <meta name="build-commit" content={__BUILD_COMMIT__} />
     <title>{basics.name} — Resume</title>
+    <style is:inline set:html={fontFaces}></style>
   </head>
   <body>
     <main class="sheet">
@@ -119,7 +140,12 @@ const langs = [...languages]
               </div>
               <p class="employer">
                 <span class="org">{job.name}</span>
-                {job.place && <span class="place">{job.place}</span>}
+                {job.place && (
+                  <span class="place">
+                    <span class="sep"> · </span>
+                    {job.place}
+                  </span>
+                )}
               </p>
               <p class="lede">{job.summary}</p>
               <ul class="points">
@@ -141,16 +167,19 @@ const langs = [...languages]
               <article class="role">
                 <div class="row">
                   <h3>
-                    {p.title},{" "}
-                    <span class="sub">
-                      {p.kind?.toLowerCase()}
-                      {p.status && ` (${p.status.toLowerCase()})`}
-                    </span>
+                    {p.title}
+                    {p.kind && (
+                      <span class="sub">
+                        {" "}
+                        — {p.kind.charAt(0).toLowerCase() + p.kind.slice(1)}
+                        {p.status && ` (${p.status.toLowerCase()})`}
+                      </span>
+                    )}
                   </h3>
                   <p class="dates">{p.url ? <a href={p.url}>{bare(p.url)}</a> : p.year}</p>
                 </div>
                 <ul class="points">
-                  {(p.facts ?? p.highlights.slice(0, 2)).map((point) => (
+                  {(p.resumeHighlights?.map((n) => p.highlights[n]) ?? p.facts ?? p.highlights.slice(0, 2)).slice(0, 3).map((point) => (
                     <li set:html={emphasize(point)} />
                   ))}
                 </ul>
@@ -161,24 +190,22 @@ const langs = [...languages]
         )
       }
 
-      <section class="pair">
-        {
-          degree && (
-            <div>
-              <h2>Education</h2>
-              <div class="row">
-                <h3>
-                  B.Sc. {degree.area}, <span class="sub">{degree.institution.replace(/\s*\(.*\)$/, "")}</span>
-                </h3>
-                <p class="dates">{degreeYears}</p>
-              </div>
+      {
+        degree && (
+          <section class="closing">
+            <h2>Education</h2>
+            <div class="row">
+              <h3>
+                B.Sc. {degree.area}, <span class="sub">{degree.institution.replace(/\s*\(.*\)$/, "")}</span>
+              </h3>
+              <p class="dates">{degreeYears}</p>
             </div>
-          )
-        }
-        <div>
-          <h2>Languages</h2>
-          <p>{langs}</p>
-        </div>
+          </section>
+        )
+      }
+      <section class="closing">
+        <h2>Languages</h2>
+        <p>{langs}</p>
       </section>
     </main>
   </body>
@@ -216,7 +243,7 @@ const langs = [...languages]
     margin: 0;
     background: oklch(0.955 0.003 270);
     color: var(--ink-2);
-    font-family: "Mona Sans Variable", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Mona Sans Resume", "Mona Sans Variable", ui-sans-serif, system-ui, sans-serif;
     font-weight: 420;
     line-height: 1.42;
     -webkit-font-smoothing: antialiased;
@@ -342,8 +369,9 @@ const langs = [...languages]
   .role .lede {
     break-after: avoid;
   }
+  /* Any closer and Apple's PDFKit reads this line into the title line. */
   .employer {
-    margin-top: 0.5pt;
+    margin-top: 4pt;
   }
   .row {
     display: flex;
@@ -367,7 +395,7 @@ const langs = [...languages]
   .dates {
     flex: none;
     color: var(--ink-3);
-    font-family: "Geist Mono Variable", ui-monospace, monospace;
+    font-family: "Geist Mono Resume", "Geist Mono Variable", ui-monospace, monospace;
     font-size: 8.2pt;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
@@ -379,9 +407,9 @@ const langs = [...languages]
     color: var(--ink-3);
     font-size: 8.8pt;
   }
-  .place::before {
-    content: "·";
-    margin: 0 5pt;
+  /* Real text, not a pseudo-element, so PDF text readers keep the space. */
+  .place .sep {
+    word-spacing: 2.6pt;
   }
   .lede {
     margin-top: 3pt;
@@ -436,17 +464,16 @@ const langs = [...languages]
     font-weight: 600;
   }
 
-  .pair {
-    display: grid;
-    grid-template-columns: 1.45fr 1fr;
-    gap: 24pt;
+  /* Education and Languages, one after the other: side by side, PDF text
+     readers interleave their lines. */
+  .closing {
     break-inside: avoid;
   }
-  .pair .row,
-  .pair > div > p {
+  .closing .row,
+  .closing > p {
     margin-top: 7pt;
   }
-  .pair > div > p {
+  .closing > p {
     color: var(--ink);
   }
 
