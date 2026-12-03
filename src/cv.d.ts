@@ -15,7 +15,7 @@ interface Basics {
   /** The hero's lead-in; falls back to `label`. Words wrapped in **double
       asterisks** are set strong, the rest quieter (see utils/emphasis). */
   headline?: string;
-  /** Short job title: resume header, structured data, social image alt. */
+  /** Short job title: resume header, structured data, social image alt when there is no headline. */
   label: string;
   /** Follows the lead-in, quieter; **marked** words are set strong. */
   tagline?: string;
