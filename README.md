@@ -71,7 +71,7 @@ All content lives in [`cv.json`](cv.json), imported through the `@cv` alias and 
 
 | Key | Feeds |
 | --- | --- |
-| `basics` | Name, role, tagline, contact, the About paragraphs, `coreSkills` and the grouped `toolkit` |
+| `basics` | Name, role, headline and tagline (words in `**double asterisks**` are set strong in the hero; an unpaired marker fails the build), contact, the About paragraphs, `coreSkills` and the grouped `toolkit` |
 | `work` | Experience roles: summary, headline `metric`, highlights and `skills` |
 | `projects` | Selected work. `tier` decides placement: `lead`, `feature`, `more` (shown on its role) or `hidden` |
 | `education`, `languages` | The About facts and the resume footer |

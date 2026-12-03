@@ -188,7 +188,7 @@ A restrained cool-grey ladder with a single saturated ultramarine-violet voice; 
 - **Display** (640, clamp(2.75rem → 6rem), 0.95, width 118%, -0.04em): the hero name, once per page.
 - **Headline** (620, clamp(1.625rem → 2.25rem), 1.15, width 108%, -0.025em): section titles and the closing contact statement.
 - **Title** (600, 1.25rem, 1.3, -0.015em): product names, employers, sub-headings such as Also in the toolkit, and the core skill names. The lead project title runs larger (clamp(1.75rem → 2.5rem), width 110%, -0.03em) as a single exception.
-- **Lead** (420, clamp(1.125rem → 1.375rem), 1.5): the hero statement and the contact sub-line, held to 34-52ch.
+- **Lead** (420, clamp(1.125rem → 1.375rem), 1.5): the hero statement and the contact sub-line, held to 34-52ch. In the hero statement, marked words are 600 in ink; the rest is 420 in ink secondary.
 - **Body** (420, 1rem on a root that scales 16-18px, 1.6): paragraphs at 64-68ch, `text-wrap: pretty`. Emphasis is weight 560-600 in ink, never colour.
 - **Body small** (420, 0.9375rem, 1.55): fact lines, positions, role highlights, skill evidence, definition values, nav links, menu items, the hero meta line.
 - **Label** (420, 0.875rem): roles, stacks, definition terms, metadata lines.

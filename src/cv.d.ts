@@ -12,10 +12,12 @@ export interface CV {
 
 interface Basics {
   name: string;
-  /** The hero's bold lead-in; falls back to `label`. */
+  /** The hero's lead-in; falls back to `label`. Words wrapped in **double
+      asterisks** are set strong, the rest quieter (see utils/emphasis). */
   headline?: string;
-  /** Short job title: resume header, structured data, social image alt. */
+  /** Short job title: resume header, structured data, social image alt when there is no headline. */
   label: string;
+  /** Follows the lead-in, quieter; **marked** words are set strong. */
   tagline?: string;
   /** Search and social preview: a title near 55 characters, a description near 150. */
   seo?: { title: string; description: string };
