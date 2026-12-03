@@ -213,9 +213,9 @@
       "url": "https://secondwindow.es",
       "startDate": "2024-10-25",
       "endDate": "2025-10-03",
-      "summary": "Led frontend development for an AI education service (Turing Dream) and built a multi-cloud architecture designer that stayed an internal prototype.",
+      "summary": "Frontend work for an AI education service (Turing Dream) and a multi-cloud architecture designer.",
       "highlights": [
-        "Built a drag-and-drop multi-cloud architecture designer (React, XYFlow) that generated Terraform for AWS, Azure, and GCP with live cost estimates (internal prototype)",
+        "Built a drag-and-drop multi-cloud architecture designer (React, XYFlow) that deployed to AWS, Azure, or GCP through Terraform, with live cost estimates; it never reached production",
         "In the designer, each cloud resource was its own node type with its own configuration, nested several levels deep",
         "Integrated Azure AD SSO and Stripe subscription billing with webhook handling"
       ],
@@ -252,7 +252,7 @@
       "highlights": [
         "Built a React SPA with live odds updates across multiple sports",
         "Set up an AWS Amplify CI/CD pipeline with a preview environment for each branch",
-        "Wrote the tests with Jest and React Testing Library and kept Lighthouse performance scores above 90"
+        "Wrote tests with Jest and React Testing Library and kept Lighthouse performance scores at 90+"
       ],
       "achievements": [
         "Launched the platform within 6 months",
@@ -275,7 +275,7 @@
       "url": "https://legacybhc.com",
       "startDate": "2023-01-15",
       "endDate": "2024-03-04",
-      "summary": "Built internal tools for a behavioral healthcare company, covering employee certification tracking, vacation requests, and HR workflows, and ran its IT systems.",
+      "summary": "Built internal tools for a behavioral healthcare company and administered its IT systems.",
       "highlights": [
         "Built certification tracking, vacation scheduling, and onboarding modules with Next.js and MongoDB",
         "Built responsive React components from Figma designs",
@@ -303,7 +303,7 @@
       "url": "https://www.etecsa.cu/",
       "startDate": "2019-09-02",
       "endDate": "2021-12-12",
-      "summary": "Built internal web applications for Cuba's national telecommunications company, used across its regional offices.",
+      "summary": "Built internal web applications for Cuba's national telecommunications company.",
       "highlights": [
         "Built a phone line transfer management system that replaced a manual workflow",
         "Built an employee feedback and evaluation platform with a React frontend and a Django REST API",
