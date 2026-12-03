@@ -71,7 +71,7 @@ All content lives in [`cv.json`](cv.json), imported through the `@cv` alias and 
 
 | Key | Feeds |
 | --- | --- |
-| `basics` | Name, role, tagline, contact, the About paragraphs, `coreSkills` and the grouped `toolkit` |
+| `basics` | Name, role, headline and tagline (words in `**double asterisks**` are set strong in the hero; an unpaired marker fails the build), contact, the About paragraphs, `coreSkills` and the grouped `toolkit` |
 | `work` | Experience roles: summary, headline `metric`, highlights and `skills` |
 | `projects` | Selected work. `tier` decides placement: `lead`, `feature`, `more` (shown on its role) or `hidden` |
 | `education`, `languages` | The About facts and the resume footer |
@@ -80,7 +80,7 @@ The home page and the resume read the same data, so they never disagree. A proje
 
 ## Resume
 
-[`src/pages/resume.astro`](src/pages/resume.astro) is a single column of real text, in reading order, so applicant tracking systems parse it cleanly. `public/resume.pdf` is that page printed to Letter, and the download buttons serve it as `Julio-Cesar-Diaz-Resume.pdf`. The page is marked `noindex` and left out of the sitemap.
+[`src/pages/resume.astro`](src/pages/resume.astro) is a single column of real text, in reading order, so applicant tracking systems parse it cleanly. It sets static cuts of its fonts, one per weight and width, because a PDF printed from a variable font holds Type 3 glyphs that some readers (Apple's PDFKit) extract with words split apart. `public/resume.pdf` is that page printed to Letter, and the download buttons serve it as `Julio-Cesar-Diaz-Resume.pdf`. The page is marked `noindex` and left out of the sitemap.
 
 ## Search and sharing
 
@@ -100,7 +100,7 @@ npm run build     # astro check, then the static build in dist/
 npm run preview   # serve dist/ locally
 ```
 
-`npm run fonts` re-cuts the self-hosted Mona Sans file to the characters the page sets ([`scripts/subset-fonts.mjs`](scripts/subset-fonts.mjs)).
+`npm run fonts` re-cuts the self-hosted Mona Sans file to the characters the page sets, and the resume's static font cuts with it ([`scripts/subset-fonts.mjs`](scripts/subset-fonts.mjs)).
 
 ## Hosting and deployments
 
