@@ -92,8 +92,9 @@ function renameFamily(font, from, to) {
   return out;
 }
 
-// Name records to keep: the standard names, plus the licence text and URL
-// (13, 14), which the subsetter drops unless asked.
+// Name records to keep: the standard names, plus the licence description
+// and URL (13, 14), which the subsetter drops unless asked. Today's sources
+// carry only the URL; the licence text itself ships in OFL.txt.
 const preserveNameIds = [0, 1, 2, 3, 4, 5, 6, 13, 14];
 
 /** Cut a font to the page's characters; a Mona Sans cut is renamed on the way. */
