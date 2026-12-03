@@ -15,6 +15,9 @@ export interface CV {
 
 interface Basics {
   name: string;
+  /** The hero's bold lead-in; falls back to `label`. */
+  headline?: string;
+  /** Short job title: resume header, structured data, social image alt. */
   label: string;
   tagline?: string;
   /** Search and social preview: a title near 55 characters, a description near 150. */

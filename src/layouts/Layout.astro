@@ -26,7 +26,7 @@ const metaDescription = Astro.props.description ?? seo?.description ?? summary;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const socialImage = new URL(image, Astro.site).href;
-const imageAlt = `${name}, ${label.toLowerCase()}`;
+const imageAlt = `${name}, ${label}`;
 
 // Only the profiles the page itself links to.
 const sameAs = socialLinks(profiles).map((p) => p.url);

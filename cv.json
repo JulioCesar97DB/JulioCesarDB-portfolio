@@ -1,18 +1,19 @@
 {
   "basics": {
     "name": "Julio César Díaz",
-    "label": "Full-stack engineer",
-    "tagline": "I lead the frontend of a SaaS that manages 240,000+ business listings across 5,800+ locations. Outside of that, I'm building two products of my own, for web and mobile.",
+    "headline": "Software engineer specializing in frontend",
+    "label": "Software Engineer, Frontend",
+    "tagline": "I build web apps with React and Next.js that load fast and stay easy to change as the product grows. Right now that's a business-listings platform at ConsumrBuzz.",
     "seo": {
-      "title": "Julio César Díaz | Full-stack engineer (React, Next.js)",
-      "description": "Julio César Díaz is a full-stack engineer in West Palm Beach, Florida, building production web apps with React, Next.js, TypeScript, and FastAPI."
+      "title": "Julio César Díaz | Software Engineer, Frontend",
+      "description": "Julio César Díaz is a software engineer in West Palm Beach, Florida, specializing in frontend: production web apps with React, Next.js, and TypeScript."
     },
     "image": "/og.png",
     "email": "juliocesar97db@gmail.com",
     "phone": "+1 561-543-5788",
     "url": "https://www.juliocesardb.com",
-    "summary": "Frontend-leaning full-stack developer with 5+ years architecting and shipping production web apps in React, Next.js, and TypeScript — and owning features end to end across FastAPI, Node, and Supabase/Postgres backends. I take complex products from an empty repo to launch: secure authentication, role-based dashboards, internationalization, and the performance work that keeps everything instant. I sweat the details users feel — accessibility, sub-2s loads, and clean architecture a team can extend without fear.",
-    "resumeSummary": "Full-stack engineer with 5+ years shipping production web apps in React, Next.js, and TypeScript, and owning features end to end across FastAPI, Node, and Supabase/Postgres backends. Takes products from an empty repo to launch: secure authentication, role-based dashboards, internationalization, and performance work. Bilingual in English and Spanish.",
+    "summary": "I'm a software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. I usually start from an empty repo and stay through launch: authentication, role-based dashboards, internationalization, and load times. When a feature needs it, I work on the FastAPI, Node, and Postgres side too.",
+    "resumeSummary": "Software engineer specializing in frontend, with six years of building web apps in React, Next.js, and TypeScript. Usually starts from an empty repo and stays through launch, and works on the FastAPI, Node, and Postgres side when a feature needs it. Bilingual in English and Spanish.",
     "summaryHighlights": [
       "empty repo to production",
       "5+ years",
@@ -25,9 +26,9 @@
       "sub-2s loads"
     ],
     "aboutParagraphs": [
-      "I studied Software Engineering at UCLV in Santa Clara, Cuba, and wrote my first production code there, building internal tools for ETECSA, the national telecom. Since then I've worked from Alicante, Spain, and now West Palm Beach, Florida. The job has stayed the same at its core: take a product from an empty repo to something people use every day.",
-      "Most of my time goes into the frontend: React, Next.js, and TypeScript, structured so a team can keep extending it. I'm just as comfortable on the other side of the API, with FastAPI and Node services, Postgres with row-level security on Supabase, and Docker deploys on Railway and AWS. Owning both sides means fewer handoffs and fewer surprises.",
-      "Day to day I build with AI in the loop. Claude Code is my main tool, extended with MCP servers, custom skills, and plugins, so the routine parts go fast. I still read every change before it ships, and my attention goes to the things that are easy to skip: load times, keyboard access, and empty and error states."
+      "I studied Software Engineering at UCLV in Santa Clara, Cuba, and wrote my first production code there, building internal tools for ETECSA, the national telecom. Since then I've worked from Alicante, Spain, and now West Palm Beach, Florida. Most of that work has been taking a product from an empty repo to something people use every day.",
+      "Most of my time goes into the frontend: React, Next.js, and TypeScript, structured so a team can keep extending it. I also work on the other side of the API, with FastAPI and Node services, Postgres with row-level security on Supabase, and Docker deploys on Railway and AWS.",
+      "Day to day I build with AI in the loop. Claude Code is my main tool, extended with MCP servers, custom skills, and plugins. I read every change before it ships, and I check load times, keyboard access, and the empty and error states."
     ],
     "location": {
       "address": "",
